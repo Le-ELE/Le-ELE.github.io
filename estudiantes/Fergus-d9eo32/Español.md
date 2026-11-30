@@ -272,5 +272,10 @@
 | Una granja de qué?                                       |                                               |
 | Pollos, vacas, caballos, toros, ovejas                   |                                               |
 | ¿Dónde es la granja?                                     | Where is the farm?                            |
-| ¿De quién es la granja?                                  | of                                            |
+| ¿De quién es la granja?                                  | of who is the farm?                           |
+| leche                                                    | milk                                          |
+| queso                                                    | cheese                                        |
+| carne                                                    |                                               |
+| jamón                                                    |                                               |
+| Eso es todo                                              | That's it                                     |
 |                                                          |                                               |
