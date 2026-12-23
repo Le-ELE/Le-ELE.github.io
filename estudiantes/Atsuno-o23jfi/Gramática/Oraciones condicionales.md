@@ -145,5 +145,12 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
  * ¿Si Hitler no se hubiera suicidado, qué hubiera pasado?
  * Yo creo que si él no se hubiera suicidado, igual Estados Unidos hubiera ganado con las bombas
  * la misma opinión
- * 
+
+---
+
+* Si los dinosaurios no se hubieran extinguido, qué hubiera pasado?
+	* Si ellos no se hubieran extinguido, nosotros no hubiéramos aparecido
+* Si Rusia hubiera ganado la guerra fría, qué hubiera pasado?
+	* Si Rusia hubiera ganado la guerra, probablemente todos seríamos comunistas/socialistas
+* 
  
