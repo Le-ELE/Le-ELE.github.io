@@ -92,8 +92,15 @@ respuesta
 | nosotros                | hubiéramos | encontrado |
 | Ustedes / Ellas / Ellos | hubieran   | visto      |
 
+## Condicional compuesto
 
-
+|                         | Haber     | participio |
+| ----------------------- | --------- | ---------- |
+| yo                      | habría    | hablado    |
+| tú                      | habrías   | comido     |
+| ella / él               | habría    | estudiado  |
+| nosotros                | habríamos | encontrado |
+| Ustedes / Ellas / Ellos | habrían   | visto      |
 
 ### Si + pluscuamperfecto de subjuntivo, + condicional
 
@@ -111,11 +118,21 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
 * En Amsterdam
 * ¿Y si no hubieras estudiado arte, en qué trabajarías ahora?
 * Si no hubiera estudiado arte, trabajaría como traductora
-* Solo era buena 
+* Solo era buena con inglés, excepto por arte
 
 
 ### Si + pluscuamperfecto de subjuntivo, + condicional compuesto
 
 
+Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en ese mismo pasado
+
+* Si hubiera ganado más dinero, habría comprado la casa
+* Si hubiera estudiado animación, habría
 
 ### Si + pluscuamperfecto de subjuntivo, + pluscuamperfecto de subjuntivo
+
+Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en ese mismo pasado
+
+ * Si hubiera ganado más dinero, hubiera comprado la casa
+ * ¿Qué cosas hubieran ocurrido en tu vida si hubieras tomado una decisión en particular?
+ 
