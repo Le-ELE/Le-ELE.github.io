@@ -103,7 +103,15 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
 * ¿Qué cosas harías ahora si hubieras tomado otras decisiones en el pasado?
 	* Si yo no hubiera estudiado lingüística, no sería tu profesor
 	* Si yo no hubiera aprendido inglés, no podría comunicarme con los extranjeros
-	* Si yo hubiera 
+	* Si yo hubiera estudiado japonés cuando era pequeño, ahora lo hablaría
+	* Si yo no me hubiera mudado a Alemania, no trabajaría para mi empresa
+* ¿Cuál acción cambió definitivamente tu vida?
+* Yo estudié en la escuela de arte 
+* En cuál ciudad?
+* En Amsterdam
+* ¿Y si no hubieras estudiado arte, en qué trabajarías ahora?
+* Si no hubiera estudiado arte, trabajaría como traductora
+* Solo era buena 
 
 
 ### Si + pluscuamperfecto de subjuntivo, + condicional compuesto
