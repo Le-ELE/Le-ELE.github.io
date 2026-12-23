@@ -81,11 +81,29 @@ respuesta
 # 3. Oraciones condicionales imposibles
 
 
+## Pluscuamperfecto de subjuntivo
+
+
+|                         | Haber      | participio |
+| ----------------------- | ---------- | ---------- |
+| yo                      | hubiera    | hablado    |
+| tú                      | hubieras   | comido     |
+| ella / él               | hubiera    | estudiado  |
+| nosotros                | hubiéramos | encontrado |
+| Ustedes / Ellas / Ellos | hubieran   | visto      |
+
+
+
+
 ### Si + pluscuamperfecto de subjuntivo, + condicional
 
 Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en el presente
 
-Si hubiera teni
+* Si hubiera conseguido el dinero, compraría la casa
+* ¿Qué cosas harías ahora si hubieras tomado otras decisiones en el pasado?
+	* Si yo no hubiera estudiado lingüística, no sería tu profesor
+	* Si yo no hubiera aprendido inglés, no podría comunicarme con los extranjeros
+	* Si yo hubiera 
 
 
 ### Si + pluscuamperfecto de subjuntivo, + condicional compuesto
