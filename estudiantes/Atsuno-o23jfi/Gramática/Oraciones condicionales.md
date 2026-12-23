@@ -123,16 +123,22 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
 
 ### Si + pluscuamperfecto de subjuntivo, + condicional compuesto
 
-
+(Prefieren en España)
 Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en ese mismo pasado
 
 * Si hubiera ganado más dinero, habría comprado la casa
-* Si hubiera estudiado animación, habría
+* Si hubiera estudiado animación, habría sido una animadora
+* 
 
 ### Si + pluscuamperfecto de subjuntivo, + pluscuamperfecto de subjuntivo
 
+(Preferimos en Latam)
 Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en ese mismo pasado
 
  * Si hubiera ganado más dinero, hubiera comprado la casa
  * ¿Qué cosas hubieran ocurrido en tu vida si hubieras tomado una decisión en particular?
+ * Si hubiera estudiado animación, hubiera sido una animadora
+ * ¿Si no hubieras estudiado arte, ni traducción, qué hubieras estudiado?
+ * Si no hubiera estudiado arte ni traducción, hubiera estudiado relaciones internacionales
+ * 
  
