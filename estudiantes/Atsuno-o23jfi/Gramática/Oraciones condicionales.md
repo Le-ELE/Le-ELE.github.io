@@ -140,5 +140,10 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
  * Si hubiera estudiado animación, hubiera sido una animadora
  * ¿Si no hubieras estudiado arte, ni traducción, qué hubieras estudiado?
  * Si no hubiera estudiado arte ni traducción, hubiera estudiado relaciones internacionales
+ * ¿Si no hubieras ido a vivir a Alemania, a dónde hubieras ido?
+ * Si no hubiera ido a vivir a Alemania, hubiera ido a vivir a España o a México 
+ * ¿Si Hitler no se hubiera suicidado, qué hubiera pasado?
+ * Yo creo que si él no se hubiera suicidado, igual Estados Unidos hubiera ganado con las bombas
+ * la misma opinión
  * 
  
