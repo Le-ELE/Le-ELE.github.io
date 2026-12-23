@@ -152,5 +152,15 @@ Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en
 	* Si ellos no se hubieran extinguido, nosotros no hubiéramos aparecido
 * Si Rusia hubiera ganado la guerra fría, qué hubiera pasado?
 	* Si Rusia hubiera ganado la guerra, probablemente todos seríamos comunistas/socialistas
-* 
+* Creo lo mismo
+* tercer
+* Si hubieras nacido como chica, cómo hubieras vivido?
+	* Probablemente hubiera vivido una vida también muy tranquila
+---
+
+Escribir una pequeña historia real de tu vida con algo que tuvo y tiene muchas consecuencias.
+
+Ejemplo:
+
+Cuando yo tenía 14 años conocí a una chica a la que le gustaba leer mucho. Si yo no la hubiera conocido, no hubiera estudiado lingüística y si no hubiera estudiado lingüística, no sería profesor de español y si no hubiera sido profesor de español, no hablaría contigo.
  
