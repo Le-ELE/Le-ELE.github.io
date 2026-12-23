@@ -163,4 +163,21 @@ Escribir una pequeña historia real de tu vida con algo que tuvo y tiene muchas 
 Ejemplo:
 
 Cuando yo tenía 14 años conocí a una chica a la que le gustaba leer mucho. Si yo no la hubiera conocido, no hubiera estudiado lingüística y si no hubiera estudiado lingüística, no sería profesor de español y si no hubiera sido profesor de español, no hablaría contigo.
+
+
+---
+Números ordinales
+
+primero
+segundo
+tercero
+cuarto
+quinto
+sexto
+séptimo
+octavo
+noveno
+décimo
+
+
  
