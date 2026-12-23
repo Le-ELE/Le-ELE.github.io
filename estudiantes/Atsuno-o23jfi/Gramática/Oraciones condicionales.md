@@ -26,7 +26,7 @@ Si presente, imperativo
 	Si corres en el fin de semana, avísame
 ---
 
-# Oraciones condicionales irreales
+# 2. Oraciones condicionales irreales
 
 Si + imperfecto de subjuntivo, + condicional
 
@@ -74,3 +74,22 @@ Si + imperfecto de subjuntivo, + condicional
 	* Jesucristo
 
 respuesta
+
+
+---
+
+# 3. Oraciones condicionales imposibles
+
+
+### Si + pluscuamperfecto de subjuntivo, + condicional
+
+Para hablar de cosas que si hubieran ocurrido en el pasado, tendrían efectos en el presente
+
+Si hubiera teni
+
+
+### Si + pluscuamperfecto de subjuntivo, + condicional compuesto
+
+
+
+### Si + pluscuamperfecto de subjuntivo, + pluscuamperfecto de subjuntivo
